@@ -1,0 +1,1 @@
+window.IC_CONFIG={url:"https://dlfwehnresvhndkbrblw.supabase.co",anon:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRsZndlaG5yZXN2aG5ka2JyYmx3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxMjgzMjksImV4cCI6MjExMTcwNDMyOX0.JX83kdLPsQOgjChi04EzFntV79UWJdxHnqE_zjT2TFs"};
